@@ -41,4 +41,3 @@ Clone the project
 ```bash
   git clone git@github.com:hegdehog/QlikviewExtension_HTMLTextBox.git
 ```
-"
